@@ -1,4 +1,5 @@
 import streamlit as st
+import plotly.express as px
 import pandas as pd
 
 from utils.carga_datos import cargar_asignaturas, cargar_asistencias, cargar_estudiantes,  cargar_notas
